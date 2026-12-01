@@ -9,7 +9,7 @@ importers:
   .:
     dependencies:
       date-fns-tz:
-        specifier: ^3.2.0
+        specifier: 3.2.0
         version: 3.2.0(date-fns@4.4.0)
       pelelajs:
         specifier: 2.0.1
